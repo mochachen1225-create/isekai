@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "taken_at": "2026-12-09T09:26:33+08:00",
+  "total": 5,
+  "by_section": {
+    "home": 0,
+    "quiz": 0,
+    "games": 0,
+    "itch_embed": 0,
+    "story": 1,
+    "other": 4
+  },
+  "more_pages": false,
+  "pages": [
+    {
+      "path": "scratch-end",
+      "title": "scratch-end",
+      "count": 2
+    },
+    {
+      "path": "scratch-photo",
+      "title": "scratch-photo",
+      "count": 1
+    },
+    {
+      "path": "scratch-replay",
+      "title": "scratch-replay",
+      "count": 1
+    },
+    {
+      "path": "/isekai/story/01-comic.html",
+      "title": "漫畫・第一話　月暈雙環的晚上｜貓貓勇者小隊",
+      "count": 1
+    }
+  ]
+}
