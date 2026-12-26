@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "taken_at": "2026-12-27T03:39:46+08:00",
+  "total": 3,
+  "by_section": {
+    "home": 0,
+    "quiz": 0,
+    "games": 0,
+    "itch_embed": 0,
+    "story": 0,
+    "other": 3
+  },
+  "more_pages": false,
+  "pages": [
+    {
+      "path": "scratch-photo",
+      "title": "scratch-photo",
+      "count": 1
+    },
+    {
+      "path": "scratch-replay",
+      "title": "scratch-replay",
+      "count": 1
+    },
+    {
+      "path": "scratch-end",
+      "title": "scratch-end",
+      "count": 1
+    }
+  ]
+}
